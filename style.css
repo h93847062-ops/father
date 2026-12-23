@@ -2,3 +2,67 @@
 @media(max-width:800px){.topbar{height:72px;padding:0 6vw}.topbar nav{display:none}.opening{min-height:auto;padding:45px 7vw 35px}.opening-grid{grid-template-columns:1fr;gap:45px;margin:45px auto}.opening-copy h1{font-size:clamp(55px,15vw,90px);margin:20px 0}.opening-copy h1 em{font-size:clamp(70px,19vw,115px)}.opening-description{font-size:13px}.portrait-wrap{width:min(100%,430px);justify-self:center}.portrait{height:470px;min-height:0}.opening-bottom{font-size:8px}.vertical-note{display:none}.statement{padding:85px 8vw}.statement p{font-size:22px}.letter-section,.chapters{padding:85px 7vw}.letter-heading{margin:55px auto 35px}.paper-body{font-size:13px;line-height:2.5;margin:35px auto}.chapters-heading{display:block;margin:45px 0 30px}.chapters-heading p{margin-top:18px}.chapter{grid-template-columns:35px 48px 1fr 15px;gap:12px;padding:22px 0}.chapter-icon{width:43px;height:43px}.chapter h3{font-size:16px}.chapter p{line-height:1.9}.closing{min-height:680px}footer{gap:12px;flex-wrap:wrap;justify-content:center;text-align:center;line-height:2}}
 @media(max-width:420px){.intro{padding:24px 22px}.intro-top,.intro-bottom{font-size:8px;letter-spacing:1px}.intro-line{width:35px}.intro-center h1{font-size:48px}.intro-sub{font-size:12px;line-height:2}.topbar{padding:0 20px}.wordmark{font-size:9px}.wordmark-symbol{font-size:27px}.opening{padding-left:22px;padding-right:22px}.opening-meta{font-size:7px;letter-spacing:1px}.opening-grid{margin:35px auto 45px}.opening-copy h1{font-size:57px;letter-spacing:-2px}.opening-copy h1 em{font-size:76px}.portrait{height:410px}.portrait-caption{font-size:9px}.statement{padding:75px 25px}.statement p{font-size:19px}.letter-section,.chapters{padding-left:22px;padding-right:22px}.letter-paper{padding:25px 21px}.letter-paper:before{inset:7px}.paper-top{font-size:7px;letter-spacing:1px}.paper-body{font-size:12px;line-height:2.45}.paper-bottom{font-size:7px;letter-spacing:1px}.chapter{grid-template-columns:27px 40px 1fr 10px;gap:8px}.chapter-icon{width:38px;height:38px;font-size:16px}.chapter h3{font-size:14px}.chapter p{font-size:10px}.closing{min-height:620px;padding:75px 20px}.closing h2{font-size:52px}.closing-inner>strong{font-size:16px}footer{font-size:7px;letter-spacing:1px}}
 @media(prefers-reduced-motion:no-preference){.opening-copy>*{animation:rise .8s both}.opening-copy>*:nth-child(2){animation-delay:.12s}.opening-copy>*:nth-child(3){animation-delay:.22s}.portrait-wrap{animation:rise 1s .2s both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}.chapter{transition:padding .3s,border-color .3s}.chapter:hover{padding-left:12px;padding-right:12px;border-color:#b99a64}.portrait img{transition:transform 1s,filter 1s}.portrait:hover img{transform:scale(1.025);filter:sepia(.05) saturate(.9) brightness(.9)}}
+
+
+/* Private password entrance */
+.password-gate{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 38%,#292219 0%,#11100e 48%,#080807 100%);color:#eee9df;transition:opacity .55s,visibility .55s}
+.password-gate.unlocked{opacity:0;visibility:hidden;pointer-events:none}
+.password-card{width:min(100%,430px);padding:48px 38px 34px;text-align:center;border:1px solid #b99a644d;background:linear-gradient(145deg,#1c1a16ed,#0d0d0bed);box-shadow:0 25px 90px #0009, inset 0 0 50px #c5a46b08;position:relative}
+.password-card:before,.password-card:after{content:"";position:absolute;width:34px;height:34px;border-color:#c3a16a;border-style:solid;opacity:.8}
+.password-card:before{top:12px;left:12px;border-width:1px 0 0 1px}
+.password-card:after{right:12px;bottom:12px;border-width:0 1px 1px 0}
+.password-emblem{width:54px;height:54px;margin:0 auto 24px;border:1px solid #b99a64;border-radius:50%;display:grid;place-items:center;color:#d6b77f;font:25px Georgia;position:relative}
+.password-emblem span{position:absolute;right:-8px;top:-7px;font-size:13px;color:#f0d49a}
+.password-kicker{font:9px Arial,sans-serif;letter-spacing:3px;color:#b99a64;margin:0 0 14px}
+.password-card h1{font-size:clamp(34px,8vw,46px);font-weight:500;margin:0 0 10px;color:#e5d3ad}
+.password-subtitle{font-size:12px;color:#aaa294;margin:0 0 28px;line-height:2}
+#passwordForm{display:grid;gap:13px}
+#sitePassword{width:100%;height:52px;border:1px solid #8c744c;background:#090908;color:#f3ead9;text-align:center;font:16px Arial;letter-spacing:5px;outline:none;border-radius:2px;transition:border-color .2s,box-shadow .2s}
+#sitePassword::placeholder{font:12px Vazirmatn,Arial;letter-spacing:0;color:#777064}
+#sitePassword:focus{border-color:#d6b77f;box-shadow:0 0 0 3px #c2a16b1c}
+#passwordForm button{height:51px;border:0;background:linear-gradient(110deg,#a9844d,#d5b779);color:#17130d;font:600 13px Vazirmatn,Arial;cursor:pointer;transition:filter .2s,transform .2s}
+#passwordForm button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+#passwordForm button span{margin-right:12px;font-size:17px}
+.password-error{min-height:20px;margin:0;color:#e5a08e;font-size:11px}
+.password-foot{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;color:#81745f;font:8px Arial;letter-spacing:2px}
+.password-foot i{width:32px;height:1px;background:#8c744c66}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:420px){.password-card{padding:40px 24px 30px}.password-gate{padding:18px}}
+
+
+/* Full-bleed opening poster: use the supplied artwork as one complete image. */
+.poster-opening {
+  display: block !important;
+  width: 100%;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 0 !important;
+  margin: 0;
+  overflow: hidden;
+  background: #050505;
+}
+.poster-opening::before,
+.poster-opening::after {
+  display: none !important;
+  content: none !important;
+}
+.opening-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+  object-position: center;
+  margin: 0 auto;
+}
+@media (max-width: 800px) {
+  .poster-opening {
+    padding: 0 !important;
+    min-height: 0 !important;
+  }
+  .opening-poster {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}

@@ -1,3 +1,22 @@
+
+const passwordGate=document.getElementById('passwordGate');
+const passwordForm=document.getElementById('passwordForm');
+const passwordInput=document.getElementById('sitePassword');
+const passwordError=document.getElementById('passwordError');
+passwordForm.addEventListener('submit',(event)=>{
+  event.preventDefault();
+  if(passwordInput.value==='1366'){
+    passwordError.textContent='';
+    passwordGate.classList.add('unlocked');
+    setTimeout(()=>passwordGate.remove(),600);
+    passwordInput.value='';
+  }else{
+    passwordError.textContent='رمز عبور درست نیست؛ دوباره تلاش کن.';
+    passwordInput.value='';
+    passwordInput.focus();
+  }
+});
+
 const intro=document.getElementById('intro');
 document.body.classList.add('lock');
 document.getElementById('enterButton').addEventListener('click',()=>{intro.classList.add('hide');document.body.classList.remove('lock');setTimeout(()=>intro.remove(),1000)});
